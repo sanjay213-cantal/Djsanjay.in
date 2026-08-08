@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ SANJAY | Official Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #080808;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      background:
+        radial-gradient(circle at top, #5a001f, transparent 45%),
+        linear-gradient(135deg, #050505, #19000c, #050505);
+    }
+
+    .hero h1 {
+      font-size: clamp(50px, 12vw, 110px);
+      font-weight: 900;
+      letter-spacing: 5px;
+      text-shadow: 0 0 20px #ff0055, 0 0 50px #ff0055;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 15px 0 30px;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      margin: 8px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      background: linear-gradient(90deg, #ff0055, #ff6a00);
+      box-shadow: 0 0 20px rgba(255,0,85,.5);
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 40px;
+      color: #ff3975;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #151515;
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      border: 1px solid #333;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #ff0055;
+      box-shadow: 0 0 25px rgba(255,0,85,.25);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #ff3975;
+    }
+
+    .youtube {
+      text-align: center;
+      background: #100008;
+      border-radius: 20px;
+      padding: 50px 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      background: #030303;
+      color: #aaa;
+    }
+
+    .contact {
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>DJ SANJAY</h1>
+    <p>Official DJ Remix Music Website</p>
+
+    <a class="btn" href="#music">🎵 MUSIC</a>
+    <a class="btn" href="#contact">📞 CONTACT</a>
+  </div>
+</header>
+
+<section id="music">
+  <h2 class="title">🎧 MY MUSIC</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>DJ REMIX</h3>
+      <p>Latest DJ Remix Songs</p>
+    </div>
+
+    <div class="card">
+      <h3>BOL BAM MIX</h3>
+      <p>Devotional DJ Remix</p>
+    </div>
+
+    <div class="card">
+      <h3>EDM MIX</h3>
+      <p>Powerful Bass & Dance Mix</p>
+    </div>
+
+    <div class="card">
+      <h3>VIRAL MIX</h3>
+      <p>Trending Remix Music</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="youtube">
+    <h2 class="title">▶️ MY YOUTUBE CHANNEL</h2>
+
+    <p>
+      DJ SANJAY-এর নতুন নতুন Remix Video দেখতে
+      আমাদের YouTube Channel Subscribe করুন।
+    </p>
+
+    <!-- এখানে নিজের YouTube Channel-এর link বসাও -->
+    <a class="btn"
+       href="https://www.youtube.com/"
+       target="_blank">
+       SUBSCRIBE NOW
+    </a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">📞 CONTACT</h2>
+
+  <div class="contact">
+    <p>For DJ Remix & Business Enquiry</p>
+
+    <!-- নিজের WhatsApp number বসাও -->
+    <a class="btn"
+       href="https://wa.me/91XXXXXXXXXX"
+       target="_blank">
+       💬 WhatsApp
+    </a>
+
+    <a class="btn"
+       href="mailto:yourmail@gmail.com">
+       ✉️ Email
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 DJ SANJAY. All Rights Reserved.
+</footer>
+
+</body>
+</html>
