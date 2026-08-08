@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjay.in - Welcome to our website">
+  <title>Sanjay.in</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Arial,"Noto Sans Bengali",sans-serif;
+      background:linear-gradient(135deg,#07111f,#102a43);
+      color:#fff;min-height:100vh;
+    }
+    header{
+      padding:18px 7%;display:flex;justify-content:space-between;
+      align-items:center;border-bottom:1px solid rgba(255,255,255,.12);
+      background:rgba(0,0,0,.2);backdrop-filter:blur(10px);
+    }
+    .logo{font-size:25px;font-weight:800;color:#38bdf8}
+    nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+    .hero{
+      min-height:75vh;display:flex;align-items:center;justify-content:center;
+      text-align:center;padding:60px 20px;
+    }
+    .box{max-width:800px}
+    .tag{
+      display:inline-block;padding:8px 16px;border-radius:30px;
+      background:rgba(56,189,248,.13);color:#7dd3fc;margin-bottom:20px;
+      border:1px solid rgba(125,211,252,.25)
+    }
+    h1{font-size:clamp(42px,9vw,78px);line-height:1.05;margin-bottom:18px}
+    h1 span{color:#38bdf8}
+    p{font-size:18px;line-height:1.7;color:#cbd5e1}
+    .buttons{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{
+      padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:700;
+      background:#0ea5e9;color:white;display:inline-block
+    }
+    .btn.alt{background:transparent;border:1px solid #475569}
+    .cards{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+      max-width:1000px;margin:0 auto;padding:0 20px 60px
+    }
+    .card{
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+      padding:25px;border-radius:18px;text-align:center
+    }
+    .card h3{margin:12px 0 8px}.icon{font-size:30px}
+    footer{text-align:center;padding:25px;color:#94a3b8;border-top:1px solid rgba(255,255,255,.08)}
+    @media(max-width:700px){nav{display:none}.cards{grid-template-columns:1fr}p{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Sanjay.in</div>
+    <nav>
+      <a href="#home">হোম</a>
+      <a href="#services">সেবা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="box">
+        <div class="tag">🌐 Sanjay.in</div>
+        <h1>আপনাকে <span>স্বাগতম</span></h1>
+        <p>এটি আপনার Sanjay.in ওয়েবসাইটের সুন্দর, দ্রুত এবং মোবাইল-ফ্রেন্ডলি হোমপেজ।</p>
+        <div class="buttons">
+          <a class="btn" href="#services">আমাদের সেবা</a>
+          <a class="btn alt" href="#contact">যোগাযোগ করুন</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards" id="services">
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>দ্রুত সেবা</h3>
+        <p>সহজ ও দ্রুত অনলাইন অভিজ্ঞতা।</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>মোবাইল ফ্রেন্ডলি</h3>
+        <p>মোবাইল, ট্যাব ও কম্পিউটারে সুন্দরভাবে কাজ করবে।</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>নিরাপদ</h3>
+        <p>পরিষ্কার ও সহজ ওয়েবসাইট কাঠামো।</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © 2026 Sanjay.in — All Rights Reserved
+  </footer>
+</body>
+</html>
